@@ -155,3 +155,8 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# WXT generated files and private local configuration
+.wxt/
+*.local.json
+*.local
